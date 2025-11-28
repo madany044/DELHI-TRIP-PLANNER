@@ -5,7 +5,7 @@ This script demonstrates how to use the generate_trip_plan function programmatic
 from gemini_client import generate_trip_plan
 import json
 
-# Example 1: Generate trip plan with mock (no API key needed)
+
 print("Example 1: Using Mock Mode")
 print("=" * 60)
 try:
@@ -15,7 +15,7 @@ try:
         end_date="2025-12-22",
         traveler_count=3,
         preferences=["heritage", "food", "relaxed evening"],
-        use_mock=True  # Use mock, no API key needed
+        use_mock=True  
     )
     
     print(f"\n✅ Generated plan for {plan.city}")
@@ -25,7 +25,7 @@ try:
     print(f"\n📋 First day summary: {plan.itinerary[0].summary}")
     print(f"🌤️  Weather: {plan.weather_advice.forecast_summary[:50]}...")
     
-    # Save to file
+    
     with open("example_output.json", "w", encoding="utf-8") as f:
         f.write(plan.model_dump_json(indent=2))
     print(f"\n💾 Saved full plan to example_output.json")
@@ -39,7 +39,7 @@ print("=" * 60)
 print("Uncomment the code below and set your GEMINI_API_KEY to use:")
 print("""
 import os
-os.environ["GEMINI_API_KEY"] = "your_key_here"
+os.environ["GEMINI_API_KEY"] = "AIzaSyB_NntdzhHH41f6I9nC9aYsnnhuJdn5dtI"
 
 plan = generate_trip_plan(
     city="New Delhi",

@@ -31,7 +31,7 @@ def call_gemini(prompt: str, schema_json: Dict[str, Any], api_key: str = None) -
         client = genai.Client(api_key=api_key)
         
         response = client.models.generate_content(
-            model="gemini-2.0-flash-exp",  # or "gemini-2.5-flash" if available
+            model="gemini-2.0-flash-exp",  
             contents=prompt,
             config={
                 "response_mime_type": "application/json",
@@ -97,7 +97,7 @@ def generate_trip_plan(
     if use_mock is None:
         use_mock = os.getenv("USE_MOCK", "false").lower() == "true"
     
-    # Build prompt
+ 
     preferences_str = ", ".join(preferences) if preferences else "general sightseeing"
     date_info = ""
     if start_date and end_date:
@@ -115,10 +115,10 @@ Plan a day-by-day itinerary (sensible travel order), estimated duration for attr
 
 Return JSON matching the provided schema. Use short notes and realistic durations. If unsure, leave optional fields null. Do not output any extra text."""
     
-    # Get schema JSON
+    
     schema_json = TravelPlan.model_json_schema()
     
-    # Generate response
+ 
     if use_mock:
         print("Using mock generator (no API call)...")
         response_text = mock_generate(prompt, schema_json)
@@ -126,7 +126,7 @@ Return JSON matching the provided schema. Use short notes and realistic duration
         print("Calling Gemini API...")
         response_text = call_gemini(prompt, schema_json)
     
-    # Validate and parse
+    
     try:
         travel_plan = TravelPlan.model_validate_json(response_text)
         return travel_plan

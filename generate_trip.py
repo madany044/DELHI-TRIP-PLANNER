@@ -20,7 +20,7 @@ def main():
     args = parser.parse_args()
     
     try:
-        # Generate trip plan
+        
         travel_plan = generate_trip_plan(
             city=args.city,
             start_date=args.start_date,
@@ -30,7 +30,7 @@ def main():
             use_mock=args.mock
         )
         
-        # Output result
+      
         result_json = travel_plan.model_dump_json(indent=2)
         
         if args.output:
@@ -44,7 +44,7 @@ def main():
             print(result_json)
             print("="*60)
             
-            # Pretty print summary
+           
             print("\n📋 SUMMARY")
             print(f"City: {travel_plan.city}")
             print(f"Travelers: {travel_plan.traveler_count}")
