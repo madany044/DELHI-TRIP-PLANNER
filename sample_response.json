@@ -1,0 +1,111 @@
+{
+  "city": "New Delhi",
+  "start_date": "2025-12-20",
+  "end_date": "2025-12-22",
+  "traveler_count": 3,
+  "preferences": [
+    "heritage",
+    "food",
+    "relaxed evening"
+  ],
+  "estimated_budget_per_person_in_inr": 2500,
+  "itinerary": [
+    {
+      "day": 1,
+      "summary": "Old Delhi heritage + food walk",
+      "places": [
+        {
+          "name": "Red Fort",
+          "category": "heritage",
+          "duration_minutes": 90,
+          "best_time": "morning",
+          "notes": "Buy e-ticket online to skip lines. UNESCO World Heritage Site."
+        },
+        {
+          "name": "Jama Masjid",
+          "category": "heritage",
+          "duration_minutes": 45,
+          "best_time": "late morning",
+          "notes": "Largest mosque in India. Modest dress required. Free entry."
+        },
+        {
+          "name": "Chandni Chowk (Paranthe Wali Gali)",
+          "category": "food/market",
+          "duration_minutes": 120,
+          "best_time": "late morning/noon",
+          "notes": "Try street food; go with local guide for history. Famous for parathas."
+        }
+      ]
+    },
+    {
+      "day": 2,
+      "summary": "New Delhi monuments & relaxed evening",
+      "places": [
+        {
+          "name": "Qutub Minar",
+          "category": "heritage",
+          "duration_minutes": 90,
+          "best_time": "morning",
+          "notes": "UNESCO site. Tallest brick minaret in the world. Entry fee applies."
+        },
+        {
+          "name": "Humayun's Tomb",
+          "category": "heritage",
+          "duration_minutes": 60,
+          "best_time": "afternoon",
+          "notes": "Great photo spots. Precursor to Taj Mahal. UNESCO World Heritage Site."
+        },
+        {
+          "name": "India Gate",
+          "category": "monument",
+          "duration_minutes": 30,
+          "best_time": "evening",
+          "notes": "War memorial. Free entry. Good for evening walk."
+        },
+        {
+          "name": "Connaught Place (evening)",
+          "category": "shopping/food",
+          "duration_minutes": 120,
+          "best_time": "evening",
+          "notes": "Restaurants and cafes. Shopping area."
+        }
+      ]
+    },
+    {
+      "day": 3,
+      "summary": "Lotus Temple & Akshardham",
+      "places": [
+        {
+          "name": "Lotus Temple",
+          "category": "heritage/religious",
+          "duration_minutes": 60,
+          "best_time": "morning",
+          "notes": "Bahá'í House of Worship. Free entry. Peaceful architecture."
+        },
+        {
+          "name": "Akshardham Temple",
+          "category": "heritage/religious",
+          "duration_minutes": 180,
+          "best_time": "afternoon",
+          "notes": "Modern Hindu temple complex. No photography inside. Entry fee applies."
+        }
+      ]
+    }
+  ],
+  "logistics": "Use metro + taxis (Ola/Uber). Day 1: Start at Red Fort (metro to Chandni Chowk), then walk to Jama Masjid, then explore Chandni Chowk. Day 2: Metro to Qutub Minar, then taxi to Humayun's Tomb, then metro to Central Secretariat for India Gate, walk to Connaught Place. Day 3: Metro to Kalkaji Mandir for Lotus Temple, then taxi to Akshardham.",
+  "weather_advice": {
+    "forecast_summary": "Hazy/smog conditions expected with daytime highs around 24°C and nights around 10–14°C. Light winds.",
+    "clothing": [
+      "light sweater for mornings",
+      "comfortable walking shoes",
+      "scarf/mask on smoggy days",
+      "layered clothing for temperature changes"
+    ],
+    "aqi_warning": "AQI may be very poor to hazardous in many localities. Wear N95 masks outdoors and avoid long periods of outdoor exertion, especially during peak pollution hours (early morning and evening)."
+  },
+  "sources": [
+    "holidify_top_places",
+    "local_weather_api"
+  ]
+}
+
